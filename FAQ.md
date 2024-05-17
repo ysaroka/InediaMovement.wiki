@@ -1,5 +1,6 @@
 * [I set some parameters in configuration file, but server ignores them](#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 * [Where can I view the default configuration file?](#where-can-i-view-the-default-configuration-file)
+* [How can I disable speed restrictions under certain conditions?](#how-can-i-disable-speed-restrictions-under-certain-conditions)
 
 ***
 
@@ -22,6 +23,31 @@ Also be sure to check the server crash report, as the online validator cannot de
 ### Where can I view the default configuration file?
 
 If you've changed a parameter and want to revert it back without deleting the current configuration file, you can check the current configuration file with default values [here](Default-configuration-file). It gets updated after each modification update.
+
+***
+
+### How can I disable speed restrictions under certain conditions?
+
+Sometimes, under certain conditions, it is necessary to disable the effect on the character's speed.
+
+For example, this might be needed in situations where the character equips a modded exoskeleton or activates a certain medical status.
+
+To disable speed restrictions, simply override the _PlayerBase.InediaMovement_DisableRestrictionsHandlers()_ method in your modification, returning "true" when specific conditions are met:
+
+    modded class PlayerBase
+    {
+        override bool InediaMovement_DisableRestrictionsHandlers()
+        {
+            if (/* your conditions */) {
+                // If the method returns true, all handlers affecting the character's speed will cease to do so.
+                return true;
+            }
+
+            return false;
+        }
+    }
+
+The check is performed once per second, so keep this in mind and avoid placing heavy functions there.
 
 ***
 
