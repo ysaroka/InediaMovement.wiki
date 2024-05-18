@@ -151,6 +151,14 @@ Set the value to "0" if the surface type does not affect the character's speed.
 
 ***
 
+### ForcedWalkIfCharacterIsInBush
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, the character will not be able to run through bushes and will be forced to switch to walking when in bushes.
+
+***
+
 ### SyberiaProjectStrengthImpactFrom
 ### SyberiaProjectStrengthImpactTo
 
