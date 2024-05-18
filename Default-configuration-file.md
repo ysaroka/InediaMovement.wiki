@@ -20,6 +20,7 @@
         "SurfaceStoneSpeedReduction": 0,
         "SurfaceSandSpeedReduction": 2,
         "SurfaceWaterSpeedReduction": 2,
+        "ForcedWalkIfCharacterIsInBush": 1,
         "SyberiaProjectStrengthImpactFrom": 0.8999999761581421,
         "SyberiaProjectStrengthImpactTo": 1.2999999523162842
     }
