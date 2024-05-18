@@ -13,7 +13,7 @@ Welcome to the InediaMovement wiki!
 ### Links
 * 💬 [Telegram group link](https://t.me/inediadayzmods)
 * 💬 [Discord link](https://discord.gg/y2kF9PjPts)
-* 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=XXX)
+* 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824)
 
 ### Support
 * 🎁 [Support the author](https://github.com/ysaroka/InediaSupport/wiki/Support)
