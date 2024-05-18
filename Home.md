@@ -6,7 +6,7 @@ Welcome to the InediaMovement wiki!
         * [Configuration options info](Description#configuration-options)
         * [Default configuration file](Default-configuration-file) (this file is updated after each modification update)
     * Videos showcasing the description and features of the modification:
-        * 🎬 [@InediaMovement - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=EylkXuMsi3k)
+        * 🎬 [@InediaMovement - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=N3yYEyJznUU)
 * ❓ [Frequently Asked Questions](FAQ)
 * 🐞 [Reporting bugs](Description#reporting-bugs)
 
