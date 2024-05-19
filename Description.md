@@ -19,8 +19,6 @@ There are three speed debuffs, each of which can decrease the character's speed 
 
 All these debuffs are cumulative. For example, if the character's load weight reduces their speed by "-2", and the terrain slope by "-1", then the character will ultimately receive a debuff of "-3" to movement speed.
 
-These debuffs also stack with any other movement speed debuffs, such as the vanilla low health debuff, the stamina debuffs from [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173), or the limb injury debuffs from [InediaInfectedAI](https://steamcommunity.com/sharedfiles/filedetails/?id=3031784065).
-
 There is also a mechanic that forces the character to switch to walking when in a bush.
 
 ***
