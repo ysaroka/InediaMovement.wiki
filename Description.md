@@ -4,6 +4,15 @@ This modification introduces into the game realistic effects of various factors 
 
 The goal of this modification is to inject a bit more realism and immersion into these aspects of the game. It aims to eliminate situations where players with a load weight of 30+ kg sprint uphill through the forest at a speed of 25 km/h, or simply jog comfortably with a weight of 50+ kg. Naturally, such occurrences are unrealistic in real life.
 
+List of factors influencing character movement speed:
+* Character load weight;
+* Slope of terrain;
+* Type of surface (road, grass, forest, etc.);
+* Character footwear;
+* Character collisions with bushes;
+
+If the default settings seem too hardcore, this mod has a parameter [CumulativeSpeedReductionIsActive](#cumulativespeedreductionisactive), which, when disabled, will stop speed debuffs from stacking and will instead just select the maximum debuff. This significantly reduces the impact on speed for a more casual experience, though at the expense of realism.
+
 This modification is a part of the [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173) modification but has been separated into its own modification since some players might not appreciate the ultra-realistic mechanics of [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173) but do like this particular mechanic. Therefore, if you are using [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173), you do not need to install this modification as it is already included there. If you connect both of these modifications together, "InediaMovement" will be completely ignored.
 
 This modification is fully compatible with the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) modification and includes [settings](#syberiaprojectstrengthimpactfrom) for the influence of the Syberia "Strength" skill on the limitations of this mod.
@@ -17,7 +26,7 @@ There are three speed debuffs, each of which can decrease the character's speed 
 * Terrain slope - the higher, the lower the character's movement speed.
 * Surface types - can decrease the character's movement speed, the degree of which is configurable in the settings.
 
-All these debuffs are cumulative. For example, if the character's load weight reduces their speed by "-2", and the terrain slope by "-1", then the character will ultimately receive a debuff of "-3" to movement speed.
+All these debuffs are cumulative. For example, if the character's load weight reduces their speed by "-2", and the terrain slope by "-1", then the character will ultimately receive a debuff of "-3" to movement speed. However, the modification includes the parameter [CumulativeSpeedReductionIsActive](#cumulativespeedreductionisactive), which, when disabled, will stop speed debuffs from stacking and will instead just select the maximum debuff. This significantly reduces the impact on speed for a more casual experience, though at the expense of realism.
 
 There is also a mechanic that forces the character to switch to walking when in a bush.
 
@@ -94,6 +103,8 @@ The type of debuff is clear from the parameter name, while you should specify th
 
 The stronger the debuff, the higher priority it has over other debuffs.
 
+If _WeightRestrictionsHandlerIsActive_ parameter is disabled, this parameters will not work.
+
 ***
 
 ### SlopeRestrictionsHandlerIsActive
@@ -116,6 +127,8 @@ Using these parameters, you can configure a speed debuff that the character will
 The type of debuff is understood from the parameter name, while the slope angle at which the debuff is applied should be specified.
 
 The stronger the debuff, the higher its priority over other debuffs.
+
+If _SlopeRestrictionsHandlerIsActive_ parameter is disabled, this parameters will not work.
 
 ***
 
@@ -147,6 +160,40 @@ The decrease in speed can be one of four types:
 
 Set the value to "0" if the surface type does not affect the character's speed.
 
+If _SurfaceRestrictionsHandlerIsActive_ parameter is disabled, this parameters will not work.
+
+***
+
+### SurfaceFootwearSpeedImpact
+
+With this parameter, you can adjust the impact (both negative and positive) of the character's footwear on the speed reduction introduced by the _Surface*SpeedReduction_ parameters.
+
+For example, this is how you can make "Athletic Shoes" provide "+1" impact to movement speed:
+
+    "SurfaceFootwearSpeedImpact": {
+        "AthleticShoes_ColorBase": 1
+    },
+
+In this case, for example, if the character is running on any surface that reduces their speed by "1", they will not experience a speed reduction from the surface type due to the "+1" impact from "Athletic Shoes".
+
+Since the impact supports both positive and negative values, a trick can be employed here to configure uncomfortable footwear that generates a negative impact, which will either sum up with the surface debuff or independently impose a debuff if there is no surface debuff present.
+
+For example, you can make it so that the character always receives a speed reduction while wearing "Flat Shoes":
+
+    "SurfaceFootwearSpeedImpact": {
+        "Ballerinas_ColorBase": -1
+    },
+
+In this case, the character's speed will decrease by "1" if they are wearing "Flat Shoes". And if they are simultaneously running on a surface that reduces their speed by "1", such as forest, they will experience a speed reduction of "2".
+
+Also, there is a pseudo-class of footwear "Barefoot", which can be used to adjust the impact if the character is barefoot.
+
+Impact ranges from "-4" to "4".
+
+The footwear class name is case-insensitive, and basic classes are also supported.
+
+If _SurfaceRestrictionsHandlerIsActive_ parameter is disabled, this parameter will not work.
+
 ***
 
 ### ForcedWalkIfCharacterIsInBush
@@ -154,6 +201,46 @@ Set the value to "0" if the surface type does not affect the character's speed.
 The parameter takes a boolean value, "0" or "1".
 
 If this parameter is enabled, the character will not be able to run through bushes and will be forced to switch to walking when in bushes.
+
+***
+
+### BushClasses
+
+With this parameter, you can customize the collision logic between the character and various objects.
+
+If the class of an object is present in this parameter, the collision logic for that object will take priority over the default logic implemented in this modification.
+
+For example, this is how we can enable collisions with the custom tree class "ExampleTreeClass":
+
+    "BushClasses": {
+        "ExampleTreeClass": 1
+    },
+
+In this case, when the character intersects with the "ExampleTreeClass" tree, they will slow down as if they were coming into contact with bushes.
+
+And this is how you can disable collisions with objects that have collisions enabled by default:
+
+    "BushClasses": {
+        "BushHard_b_crataegusLaevigata_2s": 0
+    },
+
+In this case, the player will run through the "BushHard_b_crataegusLaevigata_2s" bush without slowing down, while slowing down when coming into contact with any other bushes.
+
+The class name is case-sensitive, and base classes are not supported.
+
+***
+
+### CumulativeSpeedReductionIsActive
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, speed debuffs will stack, which is quite realistic but may seem like a hardcore mechanic.
+
+If you disable this parameter, instead of stacking debuffs, the maximum debuff will be selected, significantly casualizing the impact on speed at the expense of realism.
+
+Disable this parameter if the speed impact mechanic seems too hardcore for you.
+
+By default, this parameter is enabled.
 
 ***
 
