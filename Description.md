@@ -188,7 +188,7 @@ In this case, the character's speed will decrease by "1" if they are wearing "Fl
 
 Also, there is a pseudo-class of footwear "Barefoot", which can be used to adjust the impact if the character is barefoot.
 
-Impact ranges from "-4" to "4".
+The speed impact ranges from "-4" to "4" and only takes integer values.
 
 The footwear class name is case-insensitive, and basic classes are also supported.
 
