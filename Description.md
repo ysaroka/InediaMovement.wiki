@@ -72,7 +72,9 @@ To access admin commands and functions, you need to add your SteamID to the admi
         "AdminsSteamIds": [77777777777777777, 78888888888888888]
     }
 
-After adding the SteamID, the following testing commands become available for this player:
+After adding your SteamID, you will become an administrator, and if there are any errors in the configuration file, you will receive a notification about them in the game chat when joining the server as an administrator.
+
+Also after adding the SteamID, the following testing commands become available for this player:
 * **\ireload** - With this command, you can reload the game configuration file (InediaMovementConfig.json) without restarting the server. That is, after making changes to the configuration file, it is not necessary to restart the server, it is sufficient to execute this command. If there are errors in the configuration file after reloading, the default configuration file will be used, and a corresponding warning will be displayed in the in-game chat;
 * **\imdebug** - Enables or disables debug messages about factors affecting character movement speed in the chat for the current administrator;
 
