@@ -38,7 +38,7 @@ The configuration file is available here (created after server starts):
 
     %DayZserverDir%/profiles/Inedia/InediaMovementConfig.json
 
-If an error is present in the configuration file, upon entering the game, the administrator will be issued a corresponding message, and the default configuration file will be used. However, to receive this message, it is necessary to add your SteamID to the admin config file (how to do this read [here](#admin-privileges-and-commands)). Also, administrators have access to the **\ireload** command, allowing them to reload the mod configuration without restarting the server.
+If an error is present in the configuration file, upon entering the game, the administrator will be issued a corresponding message, and the default configuration file will be used. However, to receive this message, it is necessary to add your SteamID to the admin config file (how to do this read [here](#admin-privileges-and-commands)). Also, administrators have access to the **\ireload** command (entered in the game chat), allowing them to reload the mod configuration without restarting the server.
 
 If you have received this error message, it means you need to check your configuration file for errors.
 
@@ -74,7 +74,7 @@ To access admin commands and functions, you need to add your SteamID to the admi
 
 After adding your SteamID, you will become an administrator, and if there are any errors in the configuration file, you will receive a notification about them in the game chat when joining the server as an administrator.
 
-Also after adding the SteamID, the following testing commands become available for this player:
+Also after adding the SteamID, the following testing commands (entered in the game chat) become available for this player:
 * **\ireload** - With this command, you can reload the game configuration file (InediaMovementConfig.json) without restarting the server. That is, after making changes to the configuration file, it is not necessary to restart the server, it is sufficient to execute this command. If there are errors in the configuration file after reloading, the default configuration file will be used, and a corresponding warning will be displayed in the in-game chat;
 * **\imdebug** - Enables or disables debug messages about factors affecting character movement speed in the chat for the current administrator;
 
