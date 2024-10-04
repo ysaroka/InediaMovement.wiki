@@ -1,11 +1,5 @@
 Welcome to the InediaMovement wiki!
 
-### Links
-
-* 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824)
-* 💬 [Discord link](https://discord.gg/y2kF9PjPts)
-* 💬 [Telegram group link](https://t.me/inediadayzmods)
-
 ### Contents
 
 * 🏠 [Home](Home)
@@ -18,6 +12,12 @@ Welcome to the InediaMovement wiki!
 * 📄 [Default configuration file](Default-configuration-file)
 * 📝 [Patch notes](PatchNotes)
 * 🎁 [Support the author](https://github.com/ysaroka/InediaSupport/wiki/Support)
+
+### Links
+
+* 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3249445824)
+* 💬 [Discord link](https://discord.gg/y2kF9PjPts)
+* 💬 [Telegram group link](https://t.me/inediadayzmods)
 
 ### Videos showcasing the description and features of the modification
 
