@@ -1,4 +1,4 @@
-[FAQ](FAQ)
+# [FAQ](FAQ)
 
 [FAQ2](FAQ)
 
