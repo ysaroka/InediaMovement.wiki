@@ -1,3 +1,1 @@
-# Test sidebar
-xxx
-## Test sidebar 2
+[FAQ](FAQ)
