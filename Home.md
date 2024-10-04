@@ -2,7 +2,6 @@ Welcome to the InediaMovement wiki!
 
 ### Contents
 
-* 🏠 [Home](Home)
 * 📚 [Description](Description)
   * 🛠️ [Configuration file](Description#configuration-file)
   * 🔐 [Admin privileges and commands](Description#admin-privileges-and-commands)
