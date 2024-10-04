@@ -8,7 +8,7 @@ Welcome to the InediaMovement wiki!
     * Videos showcasing the description and features of the modification:
         * 🎬 [@InediaMovement - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=N3yYEyJznUU)
 * ❓ [Frequently Asked Questions](FAQ)
-* 🐞 [Reporting bugs](Description#reporting-bugs)
+* 🐞 [Reporting bugs](Reporting-bugs)
 
 ### Links
 * 💬 [Telegram group link](https://t.me/inediadayzmods)
