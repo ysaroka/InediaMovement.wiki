@@ -7,3 +7,4 @@
 * [Reporting bugs](Reporting-bugs)
 * [Default configuration file](Default-configuration-file)
 * [Patch notes](PatchNotes)
+* [Support the author](Support)
