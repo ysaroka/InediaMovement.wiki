@@ -97,13 +97,15 @@ With this parameter, you can completely disable the influence of the load weight
 ### ForcedWalkIfLoadGreaterThanKg
 ### MovementRestrictionIfLoadGreaterThanKg
 
-The parameters accept float values from "0" to infinity.
+The parameters accept float values from "-1" to infinity.
 
 Using these parameters, you can configure a speed debuff that the character will receive based on their load weight.
 
 The type of debuff is clear from the parameter name, while you should specify the threshold weight at which the debuff is applied.
 
 The stronger the debuff, the higher priority it has over other debuffs.
+
+By setting the parameter value to "-1", you will disable the check for the corresponding condition.
 
 If _WeightRestrictionsHandlerIsActive_ parameter is disabled, this parameters will not work.
 
@@ -121,14 +123,20 @@ With this parameter, you can completely disable the influence of terrain slope o
 ### MediumSlowdownIfSlopeGreaterThanDegree
 ### StrongSlowdownIfSlopeGreaterThanDegree
 ### ExtremeSlowdownIfSlopeGreaterThanDegree
+### ForcedWalkIfSlopeGreaterThanDegree
+### MovementRestrictionIfSlopeGreaterThanDegree
 
-The parameters accept float values from "0" to infinity.
+The parameters accept float values from "-1" to infinity.
 
 Using these parameters, you can configure a speed debuff that the character will receive based on the terrain slope angle.
 
 The type of debuff is understood from the parameter name, while the slope angle at which the debuff is applied should be specified.
 
 The stronger the debuff, the higher its priority over other debuffs.
+
+By setting the parameter value to "-1", you will disable the check for the corresponding condition.
+
+Regarding the parameter _MovementRestrictionIfSlopeGreaterThanDegree_, it is disabled by default, meaning it is set to "-1" due to its not very correct implementation. Because of the way slope is determined in this modification (based on the character's position now and a second ago), there is no way to determine the moment when the character can move again after this restriction is enabled, as they are standing still and the slope angle of the surface is currently "0". Therefore, the restriction is only disabled when the character turns 60 degrees. This allows players to slowly bypass this restriction by turning the character and moving in bursts, and this should be kept in mind if you decide to use this parameter.
 
 If _SlopeRestrictionsHandlerIsActive_ parameter is disabled, this parameters will not work.
 
@@ -149,6 +157,7 @@ With this parameter, you can completely disable the influence of surface type on
 ### SurfaceStoneSpeedReduction
 ### SurfaceSandSpeedReduction
 ### SurfaceWaterSpeedReduction
+### SurfaceSnowSpeedReduction
 
 The parameters accept integer values from "0" to "4".
 
@@ -161,6 +170,8 @@ The decrease in speed can be one of four types:
 * 4 (Extreme)
 
 Set the value to "0" if the surface type does not affect the character's speed.
+
+Please note that the parameter _SurfaceSnowSpeedReduction_ only affects the vanilla snow (Sakhal map) and does not affect modded snow.
 
 If _SurfaceRestrictionsHandlerIsActive_ parameter is disabled, this parameters will not work.
 
