@@ -1,5 +1,6 @@
 # InediaMovementConfig.json
     {
+        "NotificationsType": 2.0,
         "WeightRestrictionsHandlerIsActive": 1,
         "WeakSlowdownIfLoadGreaterThanKg": 20.0,
         "MediumSlowdownIfLoadGreaterThanKg": 35.0,

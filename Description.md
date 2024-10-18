@@ -82,6 +82,17 @@ Also after adding the SteamID, the following testing commands (entered in the ga
 
 ***
 
+### NotificationsType
+
+The parameter takes a integer values from "0" to "2".
+
+With this parameter, you can change the type of informational messages displayed by this mod or disable them entirely:
+* **0** - all informational messages will be disabled;
+* **1** - informational messages will be displayed in the game chat;
+* **2** - informational messages will be displayed in a pop-up notification;
+
+***
+
 ### WeightRestrictionsHandlerIsActive
 
 The parameter takes a boolean value, "0" or "1".
