@@ -26,9 +26,13 @@ There are three speed debuffs, each of which can decrease the character's speed 
 * Terrain slope - the higher, the lower the character's movement speed.
 * Surface types - can decrease the character's movement speed, the degree of which is configurable in the settings.
 
-All these debuffs are cumulative. For example, if the character's load weight reduces their speed by "-2", and the terrain slope by "-1", then the character will ultimately receive a debuff of "-3" to movement speed. However, the modification includes the parameter [CumulativeSpeedReductionIsActive](#cumulativespeedreductionisactive), which, when disabled, will stop speed debuffs from stacking and will instead just select the maximum debuff. This significantly reduces the impact on speed for a more casual experience, though at the expense of realism.
+All these debuffs are cumulative. For example, if the character's load weight reduces their speed by "2", and the terrain slope by "1", then the character will ultimately receive a debuff of "3" to movement speed. However, the modification includes the parameter [CumulativeSpeedReductionIsActive](#cumulativespeedreductionisactive), which, when disabled, will stop speed debuffs from stacking and will instead just select the maximum debuff. This significantly reduces the impact on speed for a more casual experience, though at the expense of realism.
+
+The final speed debuff is reduced by "2" if the character is under the effect of adrenaline, and if the "Syberia Project" mod is used, it is reduced by the level of adrenaline applied.
 
 There is also a mechanic that forces the character to switch to walking when in a bush.
+
+If you need to disable speed debuffs in your scripts under certain conditions, use the specially designed method for this. Learn how to do it [here](FAQ#how-can-i-disable-speed-restrictions-under-certain-conditions).
 
 ***
 
