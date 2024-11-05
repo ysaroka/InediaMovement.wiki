@@ -3,10 +3,10 @@
 Before reporting a bug, it is very important to read this:
 * [I set some parameters in configuration file, but server ignores them](FAQ#i-set-some-parameters-in-configuration-file-but-server-ignores-them)
 
-When writing a report, please mention that you have read these points in the FAQ, otherwise you will be asked to review them.
+In this modification, I've already implemented everything I initially planned, so the likelihood of adding new mechanics is close to zero, and there's no point in suggesting them.
 
-It is also desirable to attach your configuration file.
+However, if you discover any issues or bugs in the existing mechanics, or if you encounter documentation errors, you can inform me in the following ways:
+* Through GitHub Issues [here](https://github.com/ysaroka/InediaMovement/issues)
+* By emailing me at: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
-You can report a bug [here](https://github.com/ysaroka/InediaMovement/issues) by creating a issue.
-
-Or report to e-mail: [inedia49@gmail.com](mailto:inedia49@gmail.com)
+Bugfix updates, if needed, will be released within a few days after the vanilla game updates, approximately once every three months. Additionally, there may be a few hotfix updates in the days following the main update.
