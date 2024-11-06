@@ -13,4 +13,6 @@ When writing a report, it is advisable to provide a test case (a set of actions)
 
 ### Update policy
 
-Bugfix updates, if needed, will be released within a few days after the vanilla game updates, approximately once every three months. Additionally, there may be a few hotfix updates in the days following the main update.
+Bugfix updates, if needed, will be released within a few days after the vanilla game updates, approximately once every three months.
+
+In addition, there may be a few hotfix updates in the days following the main update, and everyone will be informed about them on Telegram and Discord with an @everyone mention.
