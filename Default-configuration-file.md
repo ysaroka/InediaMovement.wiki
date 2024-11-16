@@ -29,7 +29,5 @@
         },
         "ForcedWalkIfCharacterIsInBush": 1,
         "BushClasses": {},
-        "CumulativeSpeedReductionIsActive": 1,
-        "SyberiaProjectStrengthImpactFrom": 0.8999999761581421,
-        "SyberiaProjectStrengthImpactTo": 1.2999999523162842
+        "CumulativeSpeedReductionIsActive": 1
     }

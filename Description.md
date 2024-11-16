@@ -15,7 +15,7 @@ If the default settings seem too hardcore, this mod has a parameter [CumulativeS
 
 This modification is a part of the [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173) modification but has been separated into its own modification since some players might not appreciate the ultra-realistic mechanics of [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173) but do like this particular mechanic. Therefore, if you are using [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173), you do not need to install this modification as it is already included there. If you connect both of these modifications together, "InediaMovement" will be completely ignored.
 
-This modification is fully compatible with the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) modification and includes [settings](#syberiaprojectstrengthimpactfrom) for the influence of the Syberia "Strength" skill on the limitations of this mod.
+This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. The Syberia player Strength skill level and adrenaline reduce the speed limits, while Syberia perks have no effect on the "InediaMovement" mechanics.
 
 ### In two words about the mechanics.
 
@@ -269,33 +269,6 @@ If you disable this parameter, instead of stacking debuffs, the maximum debuff w
 Disable this parameter if the speed impact mechanic seems too hardcore for you.
 
 By default, this parameter is enabled.
-
-***
-
-### SyberiaProjectStrengthImpactFrom
-### SyberiaProjectStrengthImpactTo
-
-The parameters accept float values from "0" to infinity.
-
-These parameters will only work if you are using the [Syberia Project](https://steamcommunity.com/workshop/filedetails/?id=2569522069) mod.
-
-Using these parameters, you can set a multiplier for the _*IfLoadGreaterThanKg_ and _*IfSlopeGreaterThanDegree_ parameters, thus affecting them depending on the "Strength" skill learned in "Syberia Project".
-
-Let's break it down with an example using the parameter _WeakSlowdownIfLoadGreaterThanKg_ = 20 kg.
-
-If we set these multipliers to "0.9" for _SyberiaProjectStrengthImpactFrom_ and "1.3" for _SyberiaProjectStrengthImpactTo_, then at the "0" level of the "Strength" skill, the value of the parameter _WeakSlowdownIfLoadGreaterThanKg_ will be:
-
-    WeakSlowdownIfLoadGreaterThanKg = 20 * 0.9 = 18
-
-So, the character will receive a speed debuff starting from an encumbrance weight of 18 kg.
-
-At the "100" level of the "Strength" skill, the multiplier "1.3" will be used:
-
-    WeakSlowdownIfLoadGreaterThanKg = 20 * 1.3 = 26
-
-Thus, the character will receive the speed debuff only when the encumbrance weight reaches 26 kg.
-
-The multiplier linearly changes from "0.9" to "1.3" depending on the level of the "Strength" skill.
 
 ***
 

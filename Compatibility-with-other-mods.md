@@ -1,6 +1,6 @@
 # About compatibility with other mods
 
-This modification is fully compatible with the [Syberia Project](https://steamcommunity.com/sharedfiles/filedetails/?id=2569522069) modification and includes [settings](Description#syberiaprojectstrengthimpactfrom) for the influence of the "Syberia Project" "Strength" skill on the movement speed restrictions of this mod.
+This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. The Syberia player Strength skill level and adrenaline reduce the speed limits, while Syberia perks have no effect on the "InediaMovement" mechanics.
 
 According to information from users, this mod is fully compatible with [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222) mod.
 Also, all debuffs from this mod apply to the bots from the [DayZ-Expansion-AI](https://steamcommunity.com/workshop/filedetails/?id=2792982069) mod.
