@@ -33,19 +33,20 @@ Sometimes, under certain conditions, it is necessary to disable the influence of
 For example, this might be needed in situations where the character equips a modded exoskeleton or activates a certain medical status.
 
 To disable speed restrictions, simply override the _InediaMovement_Restrictions.AllRestrictionsAreActive(...)_ method in your modification, returning "false" when specific conditions are met:
-
-    modded class InediaMovement_Restrictions
+```cpp
+modded class InediaMovement_Restrictions
+{
+    override static bool AllRestrictionsAreActive(PlayerBase player)
     {
-        override static bool AllRestrictionsAreActive(PlayerBase player)
-        {
-            if ( #your conditions# ) {
-                // If the method returns false, all handlers affecting the character's speed will cease to do so.
-                return false;
-            }
-
-            return true;
+        if ( #your conditions# ) {
+            // If the method returns false, all handlers affecting the character's speed will cease to do so.
+            return false;
         }
+
+        return true;
     }
+}
+```
 
 The check is performed once per second, so keep this in mind and avoid placing heavy functions there.
 

@@ -67,16 +67,18 @@ To access admin commands and functions, you need to add your SteamID to the admi
 ⚠️ It's important that the SteamID is a string, otherwise, the configuration file will be completely ignored.
 
 ✅ Correct:
-
-    {
-        "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
-    }
+```json
+{
+    "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
+}
+```
 
 ❌ Incorrect:
-
-    {
-        "AdminsSteamIds": [77777777777777777, 78888888888888888]
-    }
+```json
+{
+    "AdminsSteamIds": [77777777777777777, 78888888888888888]
+}
+```
 
 After adding your SteamID, you will become an administrator, and if there are any errors in the configuration file, you will receive a notification about them in the game chat when joining the server as an administrator.
 
@@ -199,20 +201,22 @@ If _SurfaceRestrictionsHandlerIsActive_ parameter is disabled, this parameters w
 With this parameter, you can adjust the impact (both negative and positive) of the character's footwear on the speed reduction introduced by the _Surface*SpeedReduction_ parameters.
 
 For example, this is how you can make "Athletic Shoes" provide "+1" impact to movement speed:
-
-    "SurfaceFootwearSpeedImpact": {
-        "AthleticShoes_ColorBase": 1
-    },
+```json
+"SurfaceFootwearSpeedImpact": {
+    "AthleticShoes_ColorBase": 1
+},
+```
 
 In this case, for example, if the character is running on any surface that reduces their speed by "1", they will not experience a speed reduction from the surface type due to the "+1" impact from "Athletic Shoes".
 
 Since the impact supports both positive and negative values, a trick can be employed here to configure uncomfortable footwear that generates a negative impact, which will either sum up with the surface debuff or independently impose a debuff if there is no surface debuff present.
 
 For example, you can make it so that the character always receives a speed reduction while wearing "Flat Shoes":
-
-    "SurfaceFootwearSpeedImpact": {
-        "Ballerinas_ColorBase": -1
-    },
+```json
+"SurfaceFootwearSpeedImpact": {
+    "Ballerinas_ColorBase": -1
+},
+```
 
 In this case, the character's speed will decrease by "1" if they are wearing "Flat Shoes". And if they are simultaneously running on a surface that reduces their speed by "1", such as forest, they will experience a speed reduction of "2".
 
@@ -241,18 +245,20 @@ With this parameter, you can customize the collision logic between the character
 If the class of an object is present in this parameter, the collision logic for that object will take priority over the default logic implemented in this modification.
 
 For example, this is how we can enable collisions with the custom tree class "ExampleTreeClass":
-
-    "BushClasses": {
-        "ExampleTreeClass": 1
-    },
+```json
+"BushClasses": {
+    "ExampleTreeClass": 1
+},
+```
 
 In this case, when the character intersects with the "ExampleTreeClass" tree, they will slow down as if they were coming into contact with bushes.
 
 And this is how you can disable collisions with objects that have collisions enabled by default:
-
-    "BushClasses": {
-        "BushHard_b_crataegusLaevigata_2s": 0
-    },
+```json
+"BushClasses": {
+    "BushHard_b_crataegusLaevigata_2s": 0
+},
+```
 
 In this case, the player will run through the "BushHard_b_crataegusLaevigata_2s" bush without slowing down, while slowing down when coming into contact with any other bushes.
 
