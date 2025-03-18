@@ -18,6 +18,8 @@ Also be sure to check the server crash report, as the online validator cannot de
 
     %DayZserverDir%/profiles/crash_*.log
 
+However, to avoid constantly checking the configuration file for errors, I recommend adding your SteamID to the administrators configuration to gain access to additional commands (entered in the game chat) and features of this mod. For example, this will allow you to reload the mod configuration without restarting the server. Most importantly, in case of errors in the configuration file, you as an administrator will receive a message about it in the game chat when logging into the server or reloading the configuration, preventing any issues with a non-working config. Learn more about how to do this [here](Description#admin-privileges-and-commands).
+
 ***
 
 ### Where can I view the default configuration file?
