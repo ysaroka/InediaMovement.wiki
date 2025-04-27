@@ -15,7 +15,7 @@ If the default settings seem too hardcore, this mod has a parameter [CumulativeS
 
 This modification is a part of the [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173) modification but has been separated into its own modification since some players might not appreciate the ultra-realistic mechanics of [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173) but do like this particular mechanic. Therefore, if you are using [InediaStamina](https://steamcommunity.com/sharedfiles/filedetails/?id=2990236173), you do not need to install this modification as it is already included there. If you connect both of these modifications together, "InediaMovement" will be completely ignored.
 
-This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. The Syberia player Strength skill level and adrenaline reduce the speed limits, while Syberia perks have no effect on the "InediaMovement" mechanics.
+This modification is fully compatible with the "Syberia Project" (Syberia 1.0) and TerjeMods (Syberia 2.0) modifications. However, if you're using "TerjeSkills", a small adjustment is required for proper functionality - see the "[Compatibility with other mods](https://github.com/ysaroka/InediaMovement/wiki/Compatibility-with-other-mods#syberia-mods)" section for details.
 
 ### In two words about the mechanics.
 
