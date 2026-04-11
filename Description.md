@@ -270,8 +270,6 @@ The class name is case-sensitive, and base classes are not supported.
 
 The parameter takes a boolean value, "0" or "1".
 
-By default, this parameter is **enabled**.
-
 This setting determines how various movement penalties interact with one another. It allows you to choose between a realistic, challenging experience and a more accessible, "casual" one.
 
 * **If enabled (1):** Speed debuffs will stack together. While this adds a layer of realism, it can result in a more "hardcore" difficulty.
@@ -280,6 +278,8 @@ This setting determines how various movement penalties interact with one another
     > **Example:** In the same scenario (a **2** penalty from weight and a **1** from terrain), the character’s speed would only be reduced by **2**, as the smaller penalty is ignored.
 
 **Recommendation:** Disable this parameter if you find the speed reduction mechanics too restrictive or if you prefer a faster-paced gameplay experience.
+
+By default, this parameter is **enabled**.
 
 ***
 
