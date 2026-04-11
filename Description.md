@@ -270,13 +270,16 @@ The class name is case-sensitive, and base classes are not supported.
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, speed debuffs will stack, which is quite realistic but may seem like a hardcore mechanic.
+By default, this parameter is **enabled**.
 
-If you disable this parameter, instead of stacking debuffs, the maximum debuff will be selected, significantly casualizing the impact on speed at the expense of realism.
+This setting determines how various movement penalties interact with one another. It allows you to choose between a realistic, challenging experience and a more accessible, "casual" one.
 
-Disable this parameter if the speed impact mechanic seems too hardcore for you.
+* **If enabled (1):** Speed debuffs will stack together. While this adds a layer of realism, it can result in a more "hardcore" difficulty.
+    > **Example:** If a character's load weight reduces their speed by **2** and a steep terrain slope reduces it by **1**, the character will receive a total debuff of **3** to their movement speed.
+* **If disabled (0):** Instead of stacking, the system will only apply the **maximum** individual debuff. This significantly reduces the impact on speed, making the game feel more forgiving at the expense of realism.
+    > **Example:** In the same scenario (a **2** penalty from weight and a **1** from terrain), the character’s speed would only be reduced by **2**, as the smaller penalty is ignored.
 
-By default, this parameter is enabled.
+**Recommendation:** Disable this parameter if you find the speed reduction mechanics too restrictive or if you prefer a faster-paced gameplay experience.
 
 ***
 
