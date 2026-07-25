@@ -30,6 +30,8 @@ If you've changed a parameter and want to revert it back without deleting the cu
 
 ### How can I disable speed restrictions under certain conditions?
 
+> This section should only be read if you are familiar with modding, know how to create your own mod, and have a basic understanding of scripting. Otherwise, you should first learn these fundamentals before continuing.
+
 Sometimes, under certain conditions, it is necessary to disable the influence of load weight, terrain slope, etc., on the character's speed.
 
 For example, this might be needed in situations where the character equips a modded exoskeleton or activates a certain medical status.
