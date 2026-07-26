@@ -9,7 +9,7 @@ However, if you discover any issues or bugs in the existing mechanics, or if you
 * Through GitHub Issues [here](https://github.com/ysaroka/InediaMovement/issues) (registration on GitHub is required)
 * By emailing me at: [inedia49@gmail.com](mailto:inedia49@gmail.com)
 
-When writing a report, it is advisable to provide a test case (a set of actions) for reproducing the bug in the context of using "InediaMovement" without any other mods, except for administration mods, with a mandatory server wipe. If your server crashes or throws errors related to this mod, please provide the file or text of the latest server crash log `%DayZserverDir%/profiles/crash_*.log`. Also, if you think it's necessary, you can attach the configuration file.
+When writing a report, it is advisable to provide a test case (a set of actions) for reproducing the bug in the context of using "InediaMovement" without any other mods, except for administrative and [compatible](Compatibility-with-other-mods) ones, with a mandatory server wipe. If your server crashes or throws errors related to this mod, please provide the file or text of the latest server crash log `%DayZserverDir%/profiles/crash_*.log`. Also, if you think it's necessary, you can attach the configuration file.
 
 ### Update policy
 
