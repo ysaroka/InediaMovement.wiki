@@ -6,7 +6,7 @@
 The _BushClasses_ parameter has been removed, as it didn't serve much purpose (the same objects in the game could have different sizes).
 
 ### ☑️ *) Fixes:
-- `DayZ 1.30`: In the paths to the JSON configuration files in the scripts, backslashes were replaced with forward slashes (just to be on the safe side).
+- `DayZ 1.30`: In the paths to JSON configuration files in the scripts, backslashes have been replaced with forward slashes (just in case, as there is a suspicion that they might cause issues on some hosting platforms).
 
 ---
 
