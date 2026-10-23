@@ -29,7 +29,6 @@
         "Barefoot": -1
     },
     "ForcedWalkIfCharacterIsInBush": 1,
-    "BushClasses": {},
     "CumulativeSpeedReductionIsActive": 1
 }
 ```

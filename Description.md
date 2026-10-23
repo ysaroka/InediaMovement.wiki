@@ -238,34 +238,6 @@ If this parameter is enabled, the character will not be able to run through bush
 
 ***
 
-### BushClasses
-
-With this parameter, you can customize the collision logic between the character and various objects.
-
-If the class of an object is present in this parameter, the collision logic for that object will take priority over the default logic implemented in this modification.
-
-For example, this is how we can enable collisions with the custom tree class "ExampleTreeClass":
-```json
-"BushClasses": {
-    "ExampleTreeClass": 1
-},
-```
-
-In this case, when the character intersects with the "ExampleTreeClass" tree, they will slow down as if they were coming into contact with bushes.
-
-And this is how you can disable collisions with objects that have collisions enabled by default:
-```json
-"BushClasses": {
-    "BushHard_b_crataegusLaevigata_2s": 0
-},
-```
-
-In this case, the player will run through the "BushHard_b_crataegusLaevigata_2s" bush without slowing down, while slowing down when coming into contact with any other bushes.
-
-The class name is case-sensitive, and base classes are not supported.
-
-***
-
 ### CumulativeSpeedReductionIsActive
 
 The parameter takes a boolean value, "0" or "1".
